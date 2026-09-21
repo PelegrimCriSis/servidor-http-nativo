@@ -1,10 +1,17 @@
 {
-  "name": "api-tarefas",
+  "name": "servidor-http-nativo",
   "version": "1.0.0",
-  "description": "API HTTP em Node.js puro (sem frameworks) - Técnico em Informática, PTAS 1",
-  "main": "server.js",
+  "description": "",
+  "main": "index.js",
   "scripts": {
-    "start": "node server.js"
+    "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "license": "MIT"
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {}
 }
